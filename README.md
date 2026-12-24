@@ -8,6 +8,10 @@ Les établissements de paiement doivent surveiller les opérations de leurs clie
 
 L'objectif de ce projet est de reproduire, sur une base de données fictive, le travail d'un analyste conformité : **détecter les opérations atypiques, analyser les alertes, réduire les faux positifs et restituer les résultats** dans un tableau de bord.
 
+## Aperçu
+
+![Tableau de bord Power BI](01_dashboard_powerbi.png)
+
 ## Données
 
 Base SQL Server de **9 tables**, sur la période du 01/07/2025 au 30/06/2026 :
@@ -73,8 +77,9 @@ SQL Server (T-SQL), SSMS, Excel (tableaux croisés dynamiques, Power Query), Pow
 | `02_scenarios_detection.sql` | Requêtes T-SQL des scénarios, génération des alertes, scoring et priorisation |
 | `SQL+EXCEL.xlsx` | Contrôle croisé des résultats SQL sous Excel |
 | `OrviaPay_Dashboard_AML.pbix` | Tableau de bord Power BI (à ouvrir avec Power BI Desktop, gratuit) |
-| `dashboard.jpg` | Capture du tableau de bord |
-| `requete_sql.jpg` | Capture d'une requête de détection dans SSMS |
+| `01_dashboard_powerbi.png` | Capture du tableau de bord Power BI |
+| `02_requete_sql.png` | Capture d'une requête de détection dans SSMS |
+| `03_liste_revue_excel.png` | Capture de la liste de revue des alertes sous Excel |
 
 ## Lancer le projet
 
