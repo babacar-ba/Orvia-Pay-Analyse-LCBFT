@@ -90,5 +90,4 @@ SQL Server (T-SQL), SSMS, Excel (tableaux croisés dynamiques, Power Query), Pow
 
 ---
 
-**Auteur :** Babacar Ba – Étudiant en Master 2 Monnaie, Banque, Finance (Gestion des Risques Financiers), Université de Rouen Normandie
-[Portfolio](https://claude.ai/artifact/PwP38zRMHcdxKxF3cNR9Vn)
+**Babacar Ba** – Étudiant en Master 2 Monnaie, Banque, Finance (Gestion des Risques Financiers), Université de Rouen Normandie · [Site personnel](https://babacar-ba.github.io)
